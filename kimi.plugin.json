@@ -1,0 +1,37 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "mcm-lit",
+  "version": "0.1.0",
+  "description": "美赛文献检索助手：按题型/方法关键词检索 mcm-2027 资料库 index.md，选出最相关 2~3 篇论文展示可用点与网盘定点下载指引并沉淀记忆；通过 /mcm-lit 或“查论文 <关键词>”触发。",
+  "keywords": [
+    "美赛",
+    "MCM",
+    "ICM",
+    "论文检索",
+    "建模"
+  ],
+  "author": "Absurdity15",
+  "license": "MIT",
+  "skillInstructions": "美赛论文检索技能：核心规则见插件根目录 SKILL.md（或 /mcm-lit、自然语言“查论文 <关键词>”）。纯技能实现，不依赖 MCP。",
+  "interface": {
+    "displayName": "mcm-lit 美赛文献检索",
+    "shortDescription": "检索美赛资料库论文、模型方法与网盘定点下载出处",
+    "longDescription": "基于团队资料库 mcm-2027 的 index.md 检索最相关 2~3 篇论文，按规则输出模型结构、数据处理技巧、图表做法等可用点，并在确认后精读本地原文相关章节、给出网盘定点下载路径、将结论写入长期记忆。",
+    "developerName": "Absurdity15",
+    "websiteURL": "https://github.com/Absurdity15/mcm-lit-plugin",
+    "iconUrl": "",
+    "category": "PRODUCTIVITY",
+    "defaultLocale": "zh-CN",
+    "tryPrompts": [
+      "查论文 微分方程",
+      "查论文 遗传算法",
+      "查论文 层次分析"
+    ],
+    "skillOverrides": {
+      "mcm-lit": {
+        "displayName": "mcm-lit 美赛文献检索",
+        "description": "检索美赛资料库论文、模型方法与网盘定点下载出处"
+      }
+    }
+  }
+}
