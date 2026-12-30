@@ -1,0 +1,17 @@
+{
+  "name": "mcm-lit",
+  "version": "0.1.0",
+  "description": "美赛文献检索助手：按题型/方法关键词检索 mcm-2027 资料库 index.md，选出最相关 2~3 篇论文展示可用点与网盘定点下载指引并沉淀记忆；通过 /mcm-lit 或“查论文 <关键词>”触发。",
+  "author": "Absurdity15",
+  "homepage": "https://github.com/Absurdity15/mcm-lit-plugin",
+  "repository": "https://github.com/Absurdity15/mcm-lit-plugin",
+  "license": "MIT",
+  "keywords": [
+    "美赛",
+    "MCM",
+    "ICM",
+    "论文检索",
+    "建模"
+  ],
+  "skills": "./"
+}
