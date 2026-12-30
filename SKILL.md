@@ -29,7 +29,7 @@ description: 美赛建模与文献检索助手：检索 mcm-2027 资料库论文
 ## 第 1 步：定位仓库路径与脚本路径（首次询问并记住）
 
 - **仓库路径**：读 `Path.home() / ".mcm-lit" / "config.json"` 的 `repo_path`（可用脚本 `config --repo <路径>` 校验并保存）。
-  - 首次使用（配置不存在或 `index.md` 不在该目录下）→ 询问用户提供本机克隆的 `mcm-2027` 仓库路径。若未克隆，提示其先获私有仓库 Collaborator 权限后 `git clone https://github.com/Absurdity15/mcm-2027.git`（克隆得到的仓库含 `index.md` 与 `data_catalog/` 数据目录，但通常不含 `papers/` 原文与 `notes/` 原件）。用户给出有效路径后立即保存到 `config.json` 记住。
+  - 首次使用（配置不存在或 `index.md` 不在该目录下）→ 询问用户提供本机克隆的 `mcm-2027` 仓库路径。若未克隆，告知用户数据仓库为公开只读仓库，无需 GitHub 账号或邀请权限即可直接 `git clone https://github.com/Absurdity15/mcm-2027.git`（或在 GitHub 网页下载 ZIP 解压）（克隆得到的仓库含 `index.md` 与 `data_catalog/` 数据目录，但通常不含 `papers/` 原文与 `notes/` 原件）。用户给出有效路径后立即保存到 `config.json` 记住。
 - **脚本路径**：设 `SKILL_DIR` 为本 `SKILL.md` 所在目录（Kimi Work 从 Skill 工具返回的 `dir` 属性获取；dsh 从技能目录中 `mcm-lit` 文件夹获取），脚本为 `<SKILL_DIR>/scripts/mcm_store.py`（下文记为 `SCRIPT`）。优先用脚本做检索与检查，结构化 JSON 结果更准更快。
 - **解释器**：Windows 优先 `python`，macOS/Linux 优先 `python3`（不确定时先各试一次 `--version`）。下文命令中的 `python` 换成可用解释器。
 - **建本地索引**（脚本检索前若返回 `need_build_index: true` 或数据仓库更新了 `data_catalog/`，执行一次，约 1 秒完成）：

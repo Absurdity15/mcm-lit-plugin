@@ -12,8 +12,8 @@
 
 - **插件仓库（本仓库）**：<https://github.com/Absurdity15/mcm-lit-plugin>
 - **数据仓库 mcm-2027（索引与数据目录所在）**：<https://github.com/Absurdity15/mcm-2027>
-  - 注意：数据仓库是**私有仓库**，你的 GitHub 账号需先由管理员邀请为 Collaborator 才能 clone。
-  - 首次使用前把数据仓库克隆到本机任意目录：`git clone https://github.com/Absurdity15/mcm-2027.git`
+  - 注意：数据仓库是**公开只读仓库（Public）**——队友**无需 GitHub 账号、无需邀请权限**就能直接克隆或下载 ZIP，只有维护者本人能推送修改。
+  - 首次使用前把数据仓库克隆到本机任意目录（无需登录）：`git clone https://github.com/Absurdity15/mcm-2027.git`
   - 自 v0.2 起，仓库里新增了 **`data_catalog/`**（只含元数据的 CSV 数据目录）：即使队友只 clone 了 git 仓库、本机没有 `papers/` 文件夹，也能直接查到 7,872 个本地工作副本数据表（含列名预览）以及约 4.4 万个压缩包内 `.xls/.dta/.sav` 年鉴数据的“来源压缩包 + 包内路径”位置，再按网盘定点下载单个文件。
   - 论文与数据本体不在 git 里：按检索结果给出的“来源压缩包 + 包内路径”，到下面的网盘分享**定点下载**对应文件即可。
 - **网盘原始分享（论文与数据包出处）**：<https://pan.baidu.com/s/1rVzpX7-6rR7IHIw3dmryJQ?pwd=2027>　提取码：**`2027`**
@@ -62,8 +62,8 @@ dsh 的技能目录规范可能随版本变化，**这里给出保守方案**：
 ```text
 mcm-lit/
 ├── SKILL.md                        # 核心规则与模式路由（跨平台，无写死绝对路径）
-├── kimi.plugin.json                # Kimi 平台清单（版本 0.2.0，根 SKILL.md 入口）
-├── .claude-plugin/plugin.json      # Claude / dsh 系平台清单（版本 0.2.0）
+├── kimi.plugin.json                # Kimi 平台清单（版本 0.2.1，根 SKILL.md 入口）
+├── .claude-plugin/plugin.json      # Claude / dsh 系平台清单（版本 0.2.1）
 ├── README.md                       # 本文件（单入口说明）
 ├── scripts/
 │   └── mcm_store.py                # 纯标准库本地检索/数据抽样/按需抽取/项目自检脚本
@@ -72,5 +72,5 @@ mcm-lit/
     └── paper_workflow.md           # MCM/ICM 论文写作与 2027 合规检查细则
 ```
 
-- `SKILL.md` frontmatter、`kimi.plugin.json`、`.claude-plugin/plugin.json` 三处的 `name`（`mcm-lit`）、`description` 完全一致，版本一致（`0.2.0`），入口统一为根目录 `SKILL.md`。
+- `SKILL.md` frontmatter、`kimi.plugin.json`、`.claude-plugin/plugin.json` 三处的 `name`（`mcm-lit`）、`description` 完全一致，版本一致（`0.2.1`），入口统一为根目录 `SKILL.md`。
 - `mcm_store.py` 核心仅用 Python 标准库；`openpyxl / pandas / xlrd / pypdf` 等仅在本机已安装时选用，脚本本身不联网下载、不安装软件、不上传数据。

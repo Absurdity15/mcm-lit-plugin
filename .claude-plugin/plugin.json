@@ -1,6 +1,6 @@
 {
   "name": "mcm-lit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "美赛建模与文献检索助手：检索 mcm-2027 资料库论文索引、本地/压缩包内数据表目录与思路笔记，支持模型训练流程指导与按官方规范生成论文草稿；通过 /mcm-lit、查论文、找数据、建模写论文触发。",
   "author": "Absurdity15",
   "homepage": "https://github.com/Absurdity15/mcm-lit-plugin",
